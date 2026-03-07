@@ -1,0 +1,7 @@
+//2. First index of an element using linear search
+function linearSearch(arr, element) {
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === element) return i;
+    }
+    return -1; 
+}
